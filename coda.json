@@ -9,8 +9,8 @@
    "parts": 5,
    "caption": "Ti indebitano da adolescente per una laurea che non serve. 'Uno dei raggiri più potenti del pianeta.' 🎓\n\n#andrewtate #università #debito #istruzione #sistema #truffa",
    "due_at": "2026-12-01T20:04:52+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17896841241685392",
    "media_id": null,
    "attempts": 0,
    "error": null
