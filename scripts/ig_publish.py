@@ -3,7 +3,9 @@
 Pubblicatore cloud (gira su GitHub Actions ogni 30 minuti, anche a Mac spento).
 
 Legge coda.json dal repo, pubblica AL MASSIMO un Reel la cui ora (due_at) è
-passata, aggiorna coda.json e cancella il video dal repo dopo l'uscita.
+passata, aggiorna coda.json e cancella il video dopo l'uscita. I video
+arrivano dal Mac a pezzi come allegati della release `queue` e qui vengono
+ricomposti (vedi assemble).
 
 Ordine sicuro anti-duplicati:
   1. crea il container Instagram e SALVA subito il suo id in coda.json;
@@ -29,6 +31,7 @@ from datetime import datetime, timezone
 GRAPH = "https://graph.instagram.com/v21.0"
 GH_API = "https://api.github.com"
 CODA = "coda.json"
+RELEASE_TAG = "queue"
 MAX_ATTEMPTS = 3
 POLL_EVERY = 15  # secondi
 POLL_MAX = 600  # 10 minuti, poi riprova al run successivo
@@ -93,15 +96,54 @@ def save_coda(coda, sha, msg):
     return r["content"]["sha"]
 
 
-def delete_clip(item):
-    path = item.get("path")
-    if not path:
-        return
-    code, r = gh("GET", f"contents/{urllib.parse.quote(path)}")
+def release():
+    code, r = gh("GET", f"releases/tags/{RELEASE_TAG}")
     if code != 200:
-        return
-    gh("DELETE", f"contents/{urllib.parse.quote(path)}",
-       {"message": f"pubblicato, rimuovo {path}", "sha": r["sha"]})
+        sys.exit(f"❌ release '{RELEASE_TAG}' non trovata ({code}): {r}")
+    return r
+
+
+def assemble(item):
+    """
+    Il Mac carica il video a pezzi (upload lento → GitHub chiude richieste
+    lunghe). Qui, sulla rete veloce di GitHub, li riunisco in un unico
+    allegato della release e salvo il suo URL pubblico in item["url"].
+    """
+    rel = release()
+    assets = {a["name"]: a for a in rel["assets"]}
+    names = [f"{item['id']}.part{n:03d}" for n in range(item["parts"])]
+    missing = [n for n in names if n not in assets]
+    if missing:
+        raise RuntimeError(f"pezzi mancanti: {missing[:3]}")
+    data = b"".join(urllib.request.urlopen(assets[n]["browser_download_url"],
+                                           timeout=120).read() for n in names)
+    if item["id"] in assets:  # tentativo precedente a metà
+        gh("DELETE", f"releases/assets/{assets[item['id']]['id']}")
+    url = (f"https://uploads.github.com/repos/{REPO}/releases/{rel['id']}/assets"
+           f"?name={urllib.parse.quote(item['id'])}")
+    req = urllib.request.Request(url, data=data, method="POST", headers={
+        "Authorization": f"Bearer {GH_TOKEN}", "Content-Type": "video/mp4",
+        "Accept": "application/vnd.github+json"})
+    with urllib.request.urlopen(req, timeout=300) as r:
+        up = json.loads(r.read())
+    for n in names:
+        gh("DELETE", f"releases/assets/{assets[n]['id']}")
+    item["url"] = up["browser_download_url"]
+    print(f"🧩 Ricomposto da {len(names)} pezzi ({len(data) // 1024} KB)")
+
+
+def delete_clip(item):
+    """Dopo l'uscita il video non serve più: tolgo l'allegato (o il file legacy)."""
+    rel = release()
+    for a in rel["assets"]:
+        if a["name"] == item["id"] or a["name"].startswith(f"{item['id']}.part"):
+            gh("DELETE", f"releases/assets/{a['id']}")
+    path = item.get("path")
+    if path:
+        code, r = gh("GET", f"contents/{urllib.parse.quote(path)}")
+        if code == 200:
+            gh("DELETE", f"contents/{urllib.parse.quote(path)}",
+               {"message": f"pubblicato, rimuovo {path}", "sha": r["sha"]})
 
 
 def now_utc():
@@ -173,6 +215,15 @@ def main():
 
     check_token(coda)
     print(f"▶️  {item['id']} (previsto {item['due_at']})")
+
+    if item["status"] == "queued" and not item.get("url"):
+        try:
+            assemble(item)
+        except Exception as e:
+            fail(item, f"ricomposizione video: {e}")
+            save_coda(coda, sha, f"errore video {item['id']}")
+            return
+        sha = save_coda(coda, sha, f"video pronto {item['id']}")
 
     if item["status"] == "queued":
         code, r = ig("POST", f"{IG_USER}/media", media_type="REELS",
