@@ -1,0 +1,31 @@
+name: Pubblica Reel
+
+on:
+  schedule:
+    # ogni 30 minuti (minuti dispari: meno affollati sui runner GitHub)
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+          filter: blob:none
+          fetch-depth: 1
+      - name: Pubblica il prossimo Reel in scadenza
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/ig_publish.py
