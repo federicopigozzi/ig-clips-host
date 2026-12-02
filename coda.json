@@ -447,6 +447,18 @@
    "media_id": null,
    "attempts": 0,
    "error": null
+  },
+  {
+   "id": "1796179240_clip_08_Giorgia_Meloni_lha_snoppato.mp4",
+   "url": null,
+   "parts": 7,
+   "caption": "Corona svela: \"Giorgia Meloni l'ha snoppata perché non voleva essere offuscata!\" La verità politica cruda 🤐\n\n#Meloni #Vannacci #Politica #Strategie #Offuscamento #Verita",
+   "due_at": "2026-12-08T10:05:00+01:00",
+   "status": "queued",
+   "container_id": null,
+   "media_id": null,
+   "attempts": 0,
+   "error": null
   }
  ]
 }
