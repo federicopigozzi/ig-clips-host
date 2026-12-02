@@ -1,9 +1,12 @@
 name: Pubblica Reel
 
+# Gli avvii "schedule" di GitHub non sono affidabili (a volte non partono
+# per ore). Quindi ogni run resta vivo ~5h45, controlla la coda ogni 5
+# minuti e alla fine rilancia se stesso (workflow_dispatch col GITHUB_TOKEN
+# è permesso). Lo schedule resta solo come riserva per riaccendere la catena.
 on:
   schedule:
-    # ogni 30 minuti (minuti dispari: meno affollati sui runner GitHub)
-    - cron: "17,47 * * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 
 concurrency:
@@ -12,20 +15,37 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: scripts
           filter: blob:none
           fetch-depth: 1
-      - name: Pubblica il prossimo Reel in scadenza
+      - name: Pubblica i Reel in scadenza (loop ~5h45)
+        id: loop
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/ig_publish.py
+        run: |
+          rc=0
+          end=$((SECONDS + 19800))
+          while [ $SECONDS -lt $end ]; do
+            python3 scripts/ig_publish.py || rc=1
+            sleep 300
+          done
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+      - name: Rilancia la catena
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml -R "$GITHUB_REPOSITORY"
+      - name: Segnala errori (email da GitHub)
+        if: steps.loop.outputs.rc == '1'
+        run: exit 1
