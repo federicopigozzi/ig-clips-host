@@ -230,8 +230,8 @@
    "parts": 6,
    "caption": "Non volevano comprargli l'azienda. Volevano comprarsi il suo silenzio. 💰 Cosa avresti fatto tu? 👇\n\n#andrewtate #soldi #business #censura #hustlersuniversity #imprenditoria",
    "due_at": "2026-12-04T17:40:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17897233320685392",
    "media_id": null,
    "attempts": 0,
    "error": null
