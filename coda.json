@@ -269,8 +269,8 @@
    "parts": 6,
    "caption": "Due generi? Ban. Vaccino pericoloso? Ban. 'Internet era la Stasi'. Ma con lui non ha funzionato: 28.000 fan page. 💥\n\n#andrewtate #censura #vaccino #libertàdiparola #internet #stasi",
    "due_at": "2026-12-05T11:30:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17897324292685392",
    "media_id": null,
    "attempts": 0,
    "error": null
