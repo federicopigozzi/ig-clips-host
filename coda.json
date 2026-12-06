@@ -373,8 +373,8 @@
    "parts": 4,
    "caption": "Corona: Invitato a una serata dove viene \"trasformato in un'icona nazista\". Tatuaggi cambiati, fisico cambiato, simboli di estrema destra! 🚨\n\n#Corona #Nazismo #Fotografia #Trasformazione #Propaganda #Inchiesta",
    "due_at": "2026-12-06T17:25:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17897528568685392",
    "media_id": null,
    "attempts": 0,
    "error": null
