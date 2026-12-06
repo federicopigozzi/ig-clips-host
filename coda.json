@@ -334,8 +334,8 @@
    "parts": 7,
    "caption": "Il governo britannico spende miliardi per 'deprogrammare' i giovani uomini. Intanto i veri criminali girano liberi. 🏋️\n\n#andrewtate #palestra #uominigiovani #governo #uk #priorità",
    "due_at": "2026-12-06T10:10:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17897485569685392",
    "media_id": null,
    "attempts": 0,
    "error": null
