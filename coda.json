@@ -347,8 +347,8 @@
    "parts": 6,
    "caption": "Corona: \"Lo sai chi viene il 2? Il generale Vannacci!\" Il proprietario ride: \"Noi siamo stati i primi a lanciarlo\" 🚀 Tutto qui è iniziato!\n\n#Vannacci #Complotto #Lobby #Lancio #Inchiesta #DietrroLeQuinte",
    "due_at": "2026-12-06T10:40:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17897489304685392",
    "media_id": null,
    "attempts": 0,
    "error": null
