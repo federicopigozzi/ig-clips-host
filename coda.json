@@ -360,8 +360,8 @@
    "parts": 15,
    "caption": "Il proprietario sussurra: \"Mi dice che è stato lui a lanciare il libro, che dietro tutto c'è una mafia gay\" 🤯 La teoria esplosiva!\n\n#Vannacci #MafiaGay #Lobby #Cospirazione #Verita #Inchiesta",
    "due_at": "2026-12-06T11:45:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17897494308685392",
    "media_id": null,
    "attempts": 0,
    "error": null
