@@ -321,8 +321,8 @@
    "parts": 8,
    "caption": "Per quanto suicida si sentisse, quel pensiero lo teneva in piedi. 48 ore senza dormire e poi in giardino. 💪\n\n#andrewtate #resilienza #mentalità #forza #nonmollare #motivazione",
    "due_at": "2026-12-06T09:15:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17897482107685392",
    "media_id": null,
    "attempts": 0,
    "error": null
