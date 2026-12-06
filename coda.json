@@ -386,8 +386,8 @@
    "parts": 7,
    "caption": "Corona: \"Chi lo ha organizzato? L'Ubamba!\" La storia dietro la scena con il generale. Chi è veramente l'Ubamba? 🕵️\n\n#Ubamba #Vannacci #Organizzazione #Retroscena #MisterioItaliano #Insider",
    "due_at": "2026-12-06T18:00:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17897535813685392",
    "media_id": null,
    "attempts": 0,
    "error": null
