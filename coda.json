@@ -425,8 +425,8 @@
    "parts": 7,
    "caption": "Corona rivela: \"Ricchi imprenditori che avrebbero finanziato il partito, comprato migliaia di libri, portato milioni nelle tasche del generale\" 💰\n\n#Vannacci #Finanziamenti #Libri #Scandalo #Soldi #RicchePerdite",
    "due_at": "2026-12-07T10:40:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17897607366685392",
    "media_id": null,
    "attempts": 0,
    "error": null
