@@ -438,8 +438,8 @@
    "parts": 11,
    "caption": "Corona: \"C'erano 200 scappati di casa\" all'evento del generale. Quella che doveva essere una festa d'elite si rivela un... CAOS! 🌪️\n\n#Vannacci #Evento #ScappatiDiCasa #Realtà #Disastro #Inganno",
    "due_at": "2026-12-07T12:30:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17897615769685392",
    "media_id": null,
    "attempts": 0,
    "error": null
