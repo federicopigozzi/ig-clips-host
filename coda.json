@@ -412,8 +412,8 @@
    "parts": 10,
    "caption": "Corona arriva all'evento tutto elegante in ritardo. Tutti lo notano subito. \"Ha fatto l'ingresso Fabrizio Corona!\" L'effetto è TOTALE! 🎬\n\n#Corona #Ingresso #Effetto #Scena #Carisma #Attenzione",
    "due_at": "2026-12-07T10:15:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17897604927685392",
    "media_id": null,
    "attempts": 0,
    "error": null
