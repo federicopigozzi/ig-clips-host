@@ -451,8 +451,8 @@
    "parts": 6,
    "caption": "Corona in crisi: \"Froci, ballerini, poveri, scappati di casa, tutti che mi chiedono le foto... Non mi posso muovere!\" 😱 Il caos totale!\n\n#Corona #Evento #Caos #Realtà #Situazione #Disperazione",
    "due_at": "2026-12-07T17:05:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17897647503685392",
    "media_id": null,
    "attempts": 0,
    "error": null
