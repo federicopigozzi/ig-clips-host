@@ -516,8 +516,8 @@
    "parts": 8,
    "caption": "Corona a Vannacci: \"Io non voglio soldi, non voglio voti, non voglio potere, non voglio ruoli, non voglio entrare nel sistema\" 🙅‍♂️ Cosa vuoi allora?\n\n#Corona #Vannacci #Dichiarazione #Nopoitere #Libertà #Verità",
    "due_at": "2026-12-08T12:20:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17897734893685392",
    "media_id": null,
    "attempts": 0,
    "error": null
