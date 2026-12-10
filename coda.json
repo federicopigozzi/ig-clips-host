@@ -619,6 +619,18 @@
    "media_id": null,
    "attempts": 0,
    "error": null
+  },
+  {
+   "id": "1796902628_clip_04_Nel_camerino_senza_controllo.mp4",
+   "url": null,
+   "parts": 5,
+   "caption": "Vito Coppola racconta: nel camerino Signorini 'voleva provare a baciarmi, voleva provare a toccarmi'. E tutto avviene 'senza pass, dove dovrebbe controllare Endemol e Mediaset'. Controlli inesistenti? 👀 #Verità\n\n#AlfonsoSignorini #VitoCoppola #Camerino #Endemol #Mediaset #Controllo",
+   "due_at": "2026-12-11T10:45:00+01:00",
+   "status": "queued",
+   "container_id": null,
+   "media_id": null,
+   "attempts": 0,
+   "error": null
   }
  ]
 }
