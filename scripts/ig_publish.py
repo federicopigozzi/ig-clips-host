@@ -36,6 +36,7 @@ MAX_ATTEMPTS = 3
 POLL_EVERY = 15  # secondi
 POLL_MAX = 600  # 10 minuti, poi riprova al run successivo
 TOKEN_MAX_AGE_DAYS = 50  # il token IG dura 60 giorni
+LOW_QUEUE_DAYS = 3  # sotto: run fallito apposta (email di GitHub)
 
 IG_TOKEN = os.environ["IG_TOKEN"]
 IG_USER = os.environ["IG_USER_ID"]
@@ -208,8 +209,17 @@ def main():
         due = [i for i in items if i["status"] == "queued"
                and datetime.fromisoformat(i["due_at"]) <= now_utc()]
         if not due:
-            left = sum(i["status"] == "queued" for i in items)
-            print(f"ℹ️  Niente da pubblicare ora ({left} in coda).")
+            queued = [datetime.fromisoformat(i["due_at"]) for i in items
+                      if i["status"] == "queued"]
+            print(f"ℹ️  Niente da pubblicare ora ({len(queued)} in coda).")
+            # Coda vuota o quasi: fallisci apposta → email di GitHub all'utente.
+            if not queued:
+                sys.exit("❌ CODA VUOTA: nessun Reel programmato. "
+                         "Lancia `pipeline.py feed` sul Mac o aggiungi nuovi canali.")
+            left_days = (max(queued) - now_utc()).total_seconds() / 86400
+            if left_days < LOW_QUEUE_DAYS:
+                sys.exit(f"❌ Coda quasi vuota: copre solo {left_days:.1f} giorni. "
+                         "Il Mac deve lanciare `pipeline.py feed` (acceso?).")
             return
         item = min(due, key=lambda i: datetime.fromisoformat(i["due_at"]))
 
