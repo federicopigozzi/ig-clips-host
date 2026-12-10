@@ -581,8 +581,8 @@
    "parts": 5,
    "caption": "Corona racconta come Signorini invitava i ragazzi nei camerini del Grande Fratello con la scusa di 'mostrare il sogno'. Tangenti per la partecipazione al GF? 😨 #Scandalo\n\n#AlfonsoSignorini #GrandeFratello #Scandalo #Abusi #Mediaset #VitoCoppola",
    "due_at": "2026-12-10T19:30:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17898143394685392",
    "media_id": null,
    "attempts": 0,
    "error": null
