@@ -542,8 +542,8 @@
    "parts": 7,
    "caption": "Corona: 'Questa è l'esclusiva mondiale, non pubblicate nulla'. Ma poi la pubblica lo stesso in diretta 😅 Yamal ha un segreto che nessuno conosce... ancora. Qual è? 👀\n\n#yamal #españa #mundialcatar #esclusiva #coronaexclusive #falsissimo",
    "due_at": "2026-12-10T13:15:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17898100218685392",
    "media_id": null,
    "attempts": 0,
    "error": null
