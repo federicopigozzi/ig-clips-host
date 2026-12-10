@@ -1270,6 +1270,18 @@
    "media_id": null,
    "attempts": 0,
    "error": null
+  },
+  {
+   "id": "1796925376_clip_30_Depositata_denuncia_querela.mp4",
+   "url": null,
+   "parts": 6,
+   "caption": "La denuncia querela è stata depositata in Procura a Milano dai ragazzi. Con video, referti medici, testimonianze ⚖️ Ora tocca ai magistrati decidere 👇\n\n#Fedez #Procura #Denuncia #Milano #Giustizia #Legge #Falsissimo #Magistratura",
+   "due_at": "2026-12-18T07:30:00+01:00",
+   "status": "queued",
+   "container_id": null,
+   "media_id": null,
+   "attempts": 0,
+   "error": null
   }
  ]
 }
