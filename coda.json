@@ -594,8 +594,8 @@
    "parts": 5,
    "caption": "Audio registrato: Vito racconta scene di degradazione estrema nel camerino. 'Lui sputava per terra e io dovevo mangiare quello che lui mi sputava'. È il peggior abuso di potere? 😨 #Scandalo\n\n#AlfonsoSignorini #VitoCoppola #Abuso #Scandalo #Audio #Verità",
    "due_at": "2026-12-11T09:30:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17898246249685392",
    "media_id": null,
    "attempts": 0,
    "error": null
