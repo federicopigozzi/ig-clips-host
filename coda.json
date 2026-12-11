@@ -620,8 +620,8 @@
    "parts": 12,
    "caption": "Yamal scopre la gravidanza IN AEROPORTO. Fa fare il test a Laura nel bagno, lei risulta incinta. Lui si mette in ginocchio e implora: 'Ti prego, non mi rovinare'. 😱💔\n\n#yamal #gravidanza #aeroporto #drammatico #esclusiva #story",
    "due_at": "2026-12-11T14:00:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17898276729685392",
    "media_id": null,
    "attempts": 0,
    "error": null
