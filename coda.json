@@ -646,8 +646,8 @@
    "parts": 6,
    "caption": "Corona spiega l'azione a tenaglia: Vito Coppola da una parte con prove, Davide Donadei dall'altra. Due casi simili, stesso modus operandi. Il sistema è stato smontato? 🔍 #Verità\n\n#AlfonsoSignorini #VitoCoppola #DavideDonadei #Prove #Sistema #Verità",
    "due_at": "2026-12-12T10:30:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17898425145685392",
    "media_id": null,
    "attempts": 0,
    "error": null
