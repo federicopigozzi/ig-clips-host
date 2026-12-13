@@ -672,8 +672,8 @@
    "parts": 6,
    "caption": "La violenza non è solo quella in piazza. C'è quella della povertà, quella dei media, quella delle parole. Tutto quello che viviamo oggi è violenza 🔴 Cosa ne pensi? 👇\n\n#Violenza #Società #Povertà #Media #Comunicazione #FabrizioCorona #Verità #Consapevolezza",
    "due_at": "2026-12-13T09:30:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17898585612685392",
    "media_id": null,
    "attempts": 0,
    "error": null
