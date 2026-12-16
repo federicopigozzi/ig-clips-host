@@ -750,8 +750,8 @@
    "parts": 4,
    "caption": "Fabrizio Corona racconta come ha deciso di fare un'inchiesta sul presunto sistema di Alfonso Signorini che coinvolge Mediaset e la famiglia Berlusconi. Una storia di potere, censura e conseguenze. Continua a guardare 👇\n\n#AlfonsoSignorini #Mediaset #Berlusconi #Inchiesta #Censura #FabrizioCorona",
    "due_at": "2026-12-16T10:05:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17899151163685392",
    "media_id": null,
    "attempts": 0,
    "error": null
