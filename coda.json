@@ -776,8 +776,8 @@
    "parts": 6,
    "caption": "Corona: 'Prima che io facessi la puntata su Mediaset, loro agiscono con paura'. Oscura i profili d'accordo con Meta per evitare lo scoop. Chi teme la verità censura? 🚫 #Censura\n\n#Mediaset #Censura #Meta #FabrizioCorona #Oscuramento #Verità",
    "due_at": "2026-12-17T10:05:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17899282401685392",
    "media_id": null,
    "attempts": 0,
    "error": null
