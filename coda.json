@@ -971,8 +971,8 @@
    "parts": 6,
    "caption": "Fedez: 'Erano già stati cacciati dal locale perché molesti. Io festeggiavo il mio compleanno. Lui viene verso di me alterato e aggressivo, io mi difendo' 🤔 Chi credete? 👇\n\n#Fedez #Verità #Rissa #Esclusiva #Milano #TheClub #Falsissimo #Confronto",
    "due_at": "2026-12-24T18:10:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17900198121685392",
    "media_id": null,
    "attempts": 0,
    "error": null
