@@ -958,8 +958,8 @@
    "parts": 10,
    "caption": "TG1 condanna i ragazzi in 90 secondi senza indagare. Accusa le guardie di Fedez di essere 'sue' quando sono del locale 📺😤 Questo è giornalismo? 👇\n\n#TG1 #MediaSpectacle #FakeNews #Fedez #Giornalismo #Verità #Manipolazione #RAI",
    "due_at": "2026-12-24T09:30:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17900139036685392",
    "media_id": null,
    "attempts": 0,
    "error": null
