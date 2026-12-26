@@ -1010,8 +1010,8 @@
    "parts": 6,
    "caption": "Corona non risparmia nessuno: attacca Fedez, la Meloni e le loro scelte politiche nel referendum. Ma chi ha davvero vinto il 'no'? Sei d'accordo con questa analisi? 👇 #Polemiche\n\n#Meloni #Fedez #Referendum #Politica #Controversia #Corona",
    "due_at": "2026-12-26T10:05:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17900424543685392",
    "media_id": null,
    "attempts": 0,
    "error": null
