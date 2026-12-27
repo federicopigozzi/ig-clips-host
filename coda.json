@@ -1036,8 +1036,8 @@
    "parts": 7,
    "caption": "Corona: 'Ho denunciato Mediaset al Tribunale di Milano per stalking e distorsione'. Uno contro tutti? E intanto chiede: 'Posso essere denunciato per difendere la verità?' ⚖️ #Giustizia\n\n#FabrizioCorona #Mediaset #Denuncia #Stalking #Tribunale #Verità",
    "due_at": "2026-12-27T09:50:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17900548206685392",
    "media_id": null,
    "attempts": 0,
    "error": null
