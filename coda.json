@@ -1075,8 +1075,8 @@
    "parts": 7,
    "caption": "Una puntata di Falsissimo vale 100 canzoni di questi 'bambi di minchia' vestiti alla moda con baffetti 🎤🚫 Corona attacca la generazione di artisti? 👇\n\n#Falsissimo #Generazione #Musica #Critica #Società #FabrizioCorona #MediaItaliani #Consapevolezza",
    "due_at": "2026-12-28T17:35:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17900719671685392",
    "media_id": null,
    "attempts": 0,
    "error": null
