@@ -1088,8 +1088,8 @@
    "parts": 9,
    "caption": "Durante la registrazione Jeep ordina: 'Mettiamo un cerotto dove non è stato picchiato' per fare sembrare più ferito il ragazzo 🩹😤 Questo è giornalismo o spettacolo? 👇\n\n#Falsissimo #Jeep #Regia #Manipolazione #Verità #MediaSpectacle #Consapevolezza #Inchiesta",
    "due_at": "2026-12-29T10:00:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17900806701685392",
    "media_id": null,
    "attempts": 0,
    "error": null
