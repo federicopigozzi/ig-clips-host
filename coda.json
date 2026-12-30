@@ -1114,8 +1114,8 @@
    "parts": 7,
    "caption": "In Procura c'è una denuncia, ma i giornali raccontano solo la versione dei ragazzi come verità assoluta. Nessun approfondimento 📰🚫 È giusto? 👇\n\n#Giornalismo #Giustizia #Comunicazione #MediaSpectacle #Fedez #Verità #Responsabilità #Italia",
    "due_at": "2026-12-30T09:40:00+01:00",
-   "status": "queued",
-   "container_id": null,
+   "status": "container",
+   "container_id": "17900942316685392",
    "media_id": null,
    "attempts": 0,
    "error": null
